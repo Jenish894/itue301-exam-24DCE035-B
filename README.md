@@ -2,6 +2,9 @@
 
 **Course Code**: ITUE301 — Advanced Web Development Frameworks  
 **Examination**: Open-Book Practical Examination (SET A)  
+**Student Roll No**: 24DCE035  
+**Batch**: B  
+**GitHub Repository**: https://github.com/Jenish894/itue301-exam-24DCE035-B  
 **Tech Stack**: React + Express.js + MongoDB (Mongoose)
 
 ---
